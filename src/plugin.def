@@ -1,0 +1,5 @@
+LIBRARY "The 4222.vst3"
+EXPORTS
+    GetPluginFactory
+    InitDll
+    ExitDll
